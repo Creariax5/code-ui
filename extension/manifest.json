@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Claude Navigateur",
+  "version": "1.0.0",
+  "description": "Laisse Claude (code.claudeforge.app) piloter ce navigateur quand tu le demandes.",
+  "permissions": ["tabs", "scripting", "storage", "alarms"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_popup": "popup.html", "default_icon": "icon.png" },
+  "icons": { "128": "icon.png" }
+}
